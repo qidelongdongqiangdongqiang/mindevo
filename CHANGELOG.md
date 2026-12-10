@@ -2,6 +2,10 @@
 
 All notable production website changes are recorded here.
 
+## 2026-12-10
+
+- 新增《城市生存家》独立招生页 `/programs/mind-cube/outdoor/01/`，包含四关路线、随队导师、监护人报名、完整招生长图和微信分享封面。
+
 ## 2026-12-09
 
 - 心智立方产品页更新成长地图的 24 个课名和挑战说明。地图移至首期课程上方，首期展示《城市生存官》。
