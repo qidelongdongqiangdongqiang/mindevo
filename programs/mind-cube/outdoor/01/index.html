@@ -30,6 +30,8 @@ h1,h2,h3{font-family:var(--heavy);font-weight:900}h1{font-size:clamp(83px,7.8vw,
 @media(max-width:365px){.wrap{width:90%}.hero-copy h1{font-size:13vw}.fact-grid strong{font-size:25px}.stages{grid-template-columns:1fr}.stage-image img{aspect-ratio:1.8}.roster article,.roster article:first-child{grid-template-columns:4.9em 1fr}.gain-head h2{font-size:28px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .stage{display:flex;flex-direction:column}.stage p{flex-grow:1}.badge{align-self:flex-start}
+.identity span,.alumni span{white-space:nowrap}.identity b{font:700 .8em/1 Consolas,"Microsoft YaHei",monospace;letter-spacing:0}.alumni{text-wrap:pretty}
+@media(max-width:385px){.mast-inner{gap:6px}.identity{gap:5px}.identity svg{width:25px;height:25px}.identity span{font-size:15px;letter-spacing:0}.nav-enrol{padding-inline:11px}}
 @media(max-width:700px){.join-inner{flex-direction:column;text-align:center}.join-inner .section-label{justify-content:center}.join-inner .qr{margin-inline:auto}}
 
 .plate img{object-position:center 63%}.stage-image img{height:auto}
@@ -140,11 +142,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
  <symbol id="link" viewBox="0 0 24 24"><path d="m9 14-2 2a3 3 0 0 1-4-4l5-5a3 3 0 0 1 4 0m0 10a3 3 0 0 0 4 0l5-5a3 3 0 0 0-4-4l-2 2M8 15l8-8" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></symbol>
 </defs></svg>
 <a class="skip" href="#route">跳至挑战路线</a>
-<header class="mast"><div class="wrap mast-inner"><a class="identity" href="#top" aria-label="心智立方超级课堂，返回首页"><svg aria-hidden="true"><use href="#compass"/></svg><span>心智立方<small>超级课堂</small></span></a>
+<header class="mast"><div class="wrap mast-inner"><a class="identity" href="#top" aria-label="心智立方超级课堂，第 1 节，共 24 节，返回首页"><svg aria-hidden="true"><use href="#compass"/></svg><span>心智立方超级课堂<b>（1/24）</b></span></a>
 <nav aria-label="课程导航"><a href="#route">挑战路线</a><a href="#gains">成长收获</a><a href="#crew">随队导师</a></nav><a class="nav-enrol" href="#join">报名参加</a></div></header>
 <main id="top">
 <section class="hero wrap" aria-labelledby="title">
-<div class="hero-copy"><div class="series"><span>生存挑战系列</span><b>01 <i>/ 24</i></b></div>
+<div class="hero-copy"><div class="series"><span>生存挑战系列</span></div>
 <h1 id="title"><span>城市</span><span>生存家<span class="terminal">.</span></span></h1>
 <p class="subhead">重庆主城区 · 一日生存挑战</p>
 <p class="intro">手机与钱包封存。带上一张纸地图，和刚认识的队友开启“失联的一天”。把课本里的知识，变成敢闯世界的能力。</p>
@@ -175,13 +177,13 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </div></div></section>
 <section id="crew" class="wrap section crew"><div class="section-label"><i></i><span lang="en">THE MENTORS</span></div><div class="section-intro"><h2>谁和孩子一起出发<span>？</span></h2><p>心理团辅与生存技能训练，<br>贯穿一天的城市挑战。</p></div>
 <div class="roster"><article><div class="role">心理导师</div><h3>田老师</h3><p>国家二级心理咨询师<br>中西部国培特聘心理专家<br>从事青少年心理教育 16 年</p></article>
-<article><div class="role">生存教官</div><h3>李教官</h3><p>某航空公司副机长<br>擅长各类应急救援</p></article>
-<article><div class="role">随队陪伴</div><h3>班主任</h3><p>由北大、上海交大、北理工等<br>985 高校校友担任</p></article></div>
+<article><div class="role">生存教官</div><h3>李教官</h3><p>某航司现役机长<br>擅长各类应急救援</p></article>
+<article><div class="role">随队陪伴</div><h3>班主任</h3><p class="alumni">由<span>北大</span>、<span>上海交大</span>、<span>华东师大</span>、<span>北理工</span>、<span>西南大学</span>等 <span>985、211</span> 高校校友担任</p></article></div>
 <div class="safety"><b>健康优先 · 安全配置</b><span>1:3 师生比</span><span>双导师全程随队</span><span>意外险全覆盖</span></div>
 </section>
 <section id="join" class="join"><div class="wrap join-inner"><div><div class="section-label"><i></i><span>挑战者招募</span></div><h2>加入城市生存家<span>！</span></h2>
 <p>请监护人填写报名表，锁定孩子的挑战者席位。<br>具体班期详询成长导师，如遇雨天则顺延。</p>
-<div class="enrol-actions"><a class="button register" href="https://www.feishu.cn/share/base/form/shrcnBGFLO1MbeasHZANxS2C2db?share_link_type=qrcode&amp;ccm_open_type=form_qrcode" target="_blank" rel="noopener noreferrer">填写报名表</a><a class="consult" href="/contact/">咨询成长导师</a></div><a class="poster-link" href="poster.jpg">查看完整招生长图</a></div><figure class="qr"><div><img src="signup.png" alt="城市生存家飞书报名表二维码"></div><figcaption>长按或扫码报名</figcaption></figure></div></section>
+<div class="enrol-actions"><a class="button register" href="https://www.feishu.cn/share/base/form/shrcnBGFLO1MbeasHZANxS2C2db?share_link_type=qrcode&amp;ccm_open_type=form_qrcode" target="_blank" rel="noopener noreferrer">填写报名表</a><a class="consult" href="/contact/">咨询成长导师</a></div><a class="poster-link" href="poster.jpg?v=3a3e1c071f">查看完整招生长图</a></div><figure class="qr"><div><img src="signup.png" alt="城市生存家飞书报名表二维码"></div><figcaption>长按或扫码报名</figcaption></figure></div></section>
 </main><footer class="footer"><div class="wrap"><b>心悦星球 <span>MindEvo</span></b><p>专注为青少年构建 AI 时代的心智优势</p><a href="#top">回到顶部 ↑</a></div></footer>
 <script src="https://res.wx.qq.com/open/js/jweixin-1.6.0.js"></script>
 <script src="/assets/js/wechat-share.js?v=20260728b"></script>
