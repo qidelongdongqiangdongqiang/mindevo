@@ -143,19 +143,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   font-size: clamp(24px, 2.4vw, 38px);
   line-height: 1.35;
 }
-.family-overview dl { margin: 0; }
-.family-overview dl > div {
-  display: grid;
-  grid-template-columns: 3.5em 1fr;
-  align-items: baseline;
-  margin-top: 7px;
-}
-.family-overview dt {
-  color: var(--brick);
-  font-weight: 750;
-  border-right: 1px solid var(--city-line);
-}
-.family-overview dd { margin: 0; padding-left: 14px; color: var(--soft); }
+.family-overview h2 small { font: 700 .6em/1 Consolas, monospace; color: var(--brick); }
+.family-overview p { color: var(--soft); }
+.family-overview p + p { margin-top: 7px; }
+.family-overview strong { color: var(--brick); }
 .skip:focus { z-index: 70; }
 .back-to-top:not(.is-visible) { visibility: hidden; }
 @media (min-width: 901px) {
@@ -213,14 +204,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <div><small>沉浸剧情</small><strong>4 <i>道生存关卡</i></strong></div>
 <div><small>全程护航</small><strong>1:3 <i>师生比</i></strong></div>
 </div></aside>
-<section class="family-overview city-wrap" aria-labelledby="family-title">
-  <h2 id="family-title">一次城市挑战，两次家庭 1v1</h2>
-  <dl>
-    <div><dt>课前</dt><dd>1v1 家庭访谈，了解孩子的日常表现和家长的期待。</dd></div>
-    <div><dt>当天</dt><dd>导师带领孩子们在真实场景中完成心智训练，并适时提供个性化干预。</dd></div>
-    <div><dt>课后</dt><dd>1v1 解读 12 维评估报告，提供定制化家庭教育指导方案。</dd></div>
-  </dl>
-</section>
 <section class="route city-wrap city-section" id="route" aria-labelledby="route-title">
 <div class="city-section-label"><i></i><span lang="en">THE JOURNEY</span></div>
 <div class="section-intro"><h2 id="route-title">这一天怎么过<span>？</span></h2><p>一场定向越野闯关大戏。<br>接过挑战书，和队友一起完成四项挑战。</p></div>
@@ -237,6 +220,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <article><svg aria-hidden="true"><use href="#link"/></svg><div><small>情感人性</small><h3>懂他人 · 会连接</h3><p>与陌生队友合作，向当地人礼貌求助，也用志愿服务回馈帮助过自己的人。</p><b>礼貌求助　/　真诚致谢　/　志愿服务</b></div></article>
 <article><svg aria-hidden="true"><use href="#steps"/></svg><div><small>意志心性</small><h3>能扛事 · 有方向</h3><p>迷路时稳住自己，受挫后再试一次，在复盘中发现“原来我也能做到”。</p><b>抗挫复原　/　目标驱动　/　复盘成长</b></div></article>
 </div></div></section>
+<section class="family-overview city-wrap" aria-labelledby="family-title">
+  <h2 id="family-title"><small>03</small> 不仅仅是一天的活动</h2>
+  <p><strong>活动前</strong>｜1v1 家庭访谈，了解孩子的日常表现和家长的期待。</p>
+  <p><strong>活动后</strong>｜1v1 解读 12 维评估报告，提供定制化家庭教育指导方案。</p>
+</section>
 <section id="crew" class="city-wrap city-section crew"><div class="city-section-label"><i></i><span lang="en">THE MENTORS</span></div><div class="section-intro"><h2>谁和孩子一起出发<span>？</span></h2><p>心理团辅与生存技能训练，<br>贯穿一天的城市挑战。</p></div>
 <div class="roster"><article><div class="role">心理导师</div><h3>田老师</h3><p>国家二级心理咨询师<br>中西部国培特聘心理专家<br>从事青少年心理教育 16 年</p></article>
 <article><div class="role">生存教官</div><h3>李教官</h3><p>某航司现役机长<br>擅长各类应急救援</p></article>
