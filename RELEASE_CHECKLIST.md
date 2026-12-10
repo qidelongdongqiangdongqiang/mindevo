@@ -17,6 +17,7 @@ Use this checklist before every production deployment.
 - [ ] `sitemap.xml` parsed if sitemap changed.
 - [ ] Internal links checked with `check-site-links.ps1`.
 - [ ] Core pages opened locally or from a local static server.
+- [ ] For each changed public page, verify the primary navigation, floating contact entry, and bottom-right back-to-top button on desktop and mobile against the [web design standard](docs/web-design.md).
 
 ## 3. Commit
 
